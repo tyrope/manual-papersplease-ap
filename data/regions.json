@@ -11,7 +11,7 @@
     },
     "Day 4":{
         "connects_to": ["Day 5"],
-        "requires": "|Identity cards|"
+        "requires": "|Identity cards| and |Entry permits|"
     },
     "Day 5":{
         "connects_to": ["Day 6"],
@@ -26,7 +26,8 @@
         "requires": "|Search scanner|"
     },
     "Day 8":{
-        "connects_to": ["Day 11"]
+        "connects_to": ["Day 11"],
+        "requires": "|Diplomatic authorizations|"
     },
     "Day 11":{
         "connects_to": ["Day 12"]
