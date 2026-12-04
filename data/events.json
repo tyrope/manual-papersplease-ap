@@ -1,0 +1,144 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+    {
+        "name":"e_end_1",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_1"
+    },
+    {
+        "name":"e_end_2",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_2"
+    },
+    {
+        "name":"e_end_3",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_3"
+    },
+    {
+        "name":"e_end_4",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_4"
+    },
+    {
+        "name":"e_end_5",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_5"
+    },
+    {
+        "name":"e_end_6",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_6"
+    },
+    {
+        "name":"e_end_7",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_7"
+    },
+    {
+        "name":"e_end_8",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_8"
+    },
+    {
+        "name":"e_end_9",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_9"
+    },
+    {
+        "name":"e_end_10",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_10"
+    },
+    {
+        "name":"e_end_11",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_11"
+    },
+    {
+        "name":"e_end_12",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_12"
+    },
+    {
+        "name":"e_end_13",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_13"
+    },
+    {
+        "name":"e_end_14",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_14"
+    },
+    {
+        "name":"e_end_15",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_15"
+    },
+    {
+        "name":"e_end_16",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_16"
+    },
+    {
+        "name":"e_end_17",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_17"
+    },
+    {
+        "name":"e_end_18",
+        "category": ["Ending_event"],
+        "copy_location": "Ending_18"
+    },
+    {
+        "name":"e_end_19",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_19"
+    },
+    {
+        "name":"e_end_20",
+        "category": ["Ending_event", "Day31_event"],
+        "copy_location": "Ending_20"
+    },
+
+
+
+    {
+        "name":"e_token_1",
+        "category": ["Token_event"],
+        "copy_location": "Impor_Token"
+    },
+    {
+        "name":"e_token_2",
+        "category": ["Token_event"],
+        "copy_location": "Obristan_Token"
+    },
+    {
+        "name":"e_token_3",
+        "category": ["Token_event"],
+        "copy_location": "Antegria_Token"
+    },
+    {
+        "name":"e_token_4",
+        "category": ["Token_event"],
+        "copy_location": "Arztotska_Token"
+    },
+    {
+        "name":"e_token_5",
+        "category": ["Token_event"],
+        "copy_location": "Republia_Token"
+    },
+    {
+        "name":"e_token_6",
+        "category": ["Token_event"],
+        "copy_location": "Kolechia_Token"
+    },
+    {
+        "name":"e_token_7",
+        "category": ["Token_event"],
+        "copy_location": "United_Fed_Token"
+    }
+]
+}
+

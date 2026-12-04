@@ -1,0 +1,128 @@
+{
+  "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.items.schema.json",
+  "data": [
+    {
+        "name": "Passports",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-01"
+    },
+    {
+        "name": "Entry tickets",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-02"
+    },
+    {
+        "name": "Identity cards",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-03"
+    },
+    {
+        "name": "Entry permits",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-04"
+    },
+    {
+        "name": "Work passes",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-05"
+    },
+    {
+        "name": "Diplomatic authorizations",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-06"
+    },
+    {
+        "name": "ID supplements",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-07"
+    },
+    {
+        "name": "Passport seizure slips",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-08"
+    },
+    {
+        "name": "Access permits",
+        "category": ["Document"],
+        "progression": true,
+        "sort-key": "document-09"
+    },
+
+
+
+    {
+        "name": "Detain button",
+        "category": ["Booth unlocks"],
+        "progression": true,
+        "sort-key": "booth-01"
+    },
+    {
+        "name": "Search scanner",
+        "category": ["Booth unlocks"],
+        "progression": true,
+        "sort-key": "booth-02"
+    },
+    {
+        "name": "Tranq rifle",
+        "category": ["Booth unlocks"],
+        "progression": true,
+        "sort-key": "booth-03"
+    },
+    {
+        "name": "Reason stamp",
+        "category": ["Booth unlocks"],
+        "progression": true,
+        "sort-key": "booth-04"
+    },
+    {
+        "name": "Sniper rifle",
+        "category": ["Booth unlocks"],
+        "progression": true,
+        "sort-key": "booth-05"
+    },
+
+
+    {
+        "name": "Inspect mode",
+        "category": ["Booth upgrades"],
+        "useful": true,
+        "sort-key": "upgrade-01"
+    },
+    {
+        "name": "Stamp toggle",
+        "category": ["Booth upgrades"],
+        "useful": true,
+        "sort-key": "upgrade-02"
+    },
+    {
+        "name": "Rulebook shortcuts",
+        "category": ["Booth upgrades"],
+        "useful": true,
+        "sort-key": "upgrade-03"
+    },
+    {
+        "name": "Quick inspect",
+        "category": ["Booth upgrades"],
+        "useful": true,
+        "sort-key": "upgrade-04"
+    },
+
+
+
+    {
+        "name": "Poison",
+        "category": ["Story items"],
+        "progression": true,
+        "sort-key": "story-01"
+    }
+]
+}
+

@@ -1,0 +1,85 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.regions.schema.json",
+    "Day 1":{
+        "starting": true,
+        "connects_to": ["Day 3"],
+        "requires": "|Passports|"
+    },
+    "Day 3":{
+        "connects_to": ["Day 4"],
+        "requires": "|Entry tickets|"
+    },
+    "Day 4":{
+        "connects_to": ["Day 5"],
+        "requires": "|Identity cards|"
+    },
+    "Day 5":{
+        "connects_to": ["Day 6"],
+        "requires": "|Detain button|"
+    },
+    "Day 6":{
+        "connects_to": ["Day 7"],
+        "requires": "|Work passes|"
+    },
+    "Day 7":{
+        "connects_to": ["Day 8"],
+        "requires": "|Search scanner|"
+    },
+    "Day 8":{
+        "connects_to": ["Day 11"]
+    },
+    "Day 11":{
+        "connects_to": ["Day 12"]
+    },
+    "Day 12":{
+        "connects_to": ["Day 13"]
+    },
+    "Day 13":{
+        "connects_to": ["Day 14"],
+        "requires": "|ID supplements|"
+    },
+    "Day 14":{
+        "connects_to": ["Day 15"]
+    },
+    "Day 15":{
+        "connects_to": ["Day 16"]
+    },
+    "Day 16":{
+        "connects_to": ["Day 18"],
+        "requires": "|Tranq rifle|"
+    },
+    "Day 18":{
+        "connects_to": ["Day 20"],
+        "requires": "|Reason stamp|"
+    },
+    "Day 20":{
+        "connects_to": ["Day 23"],
+        "requires": "|Poison|"
+    },
+    "Day 23":{
+        "connects_to": ["Day 24"],
+        "requires": "|Sniper rifle|"
+    },
+    "Day 24":{
+        "connects_to": ["Day 25"],
+        "requires": "|Passport seizure slips|"
+    },
+    "Day 25":{
+        "connects_to": ["Day 26"]
+    },
+    "Day 26":{
+        "connects_to": ["Day 27"]
+    },
+    "Day 27":{
+        "connects_to": ["Day 29"],
+        "requires": "|Access permits|"
+    },
+    "Day 29":{
+        "connects_to": ["Day 30"]
+    },
+    "Day 30":{
+        "connects_to": ["Day 31"]
+    },
+    "Day 31":{}
+}
+

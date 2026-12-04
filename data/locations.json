@@ -1,0 +1,164 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
+    "data": [
+    {
+        "name":"Ending_1",
+        "category": ["endings"],
+        "region": "Day 1"
+    },
+    {
+        "name":"Ending_2",
+        "category": ["endings"],
+        "region": "Day 4"
+    },
+    {
+        "name":"Ending_3",
+        "category": ["endings"],
+        "region": "Day 12"
+    },
+    {
+        "name":"Ending_4",
+        "category": ["endings"],
+        "region": "Day 15"
+    },
+    {
+        "name":"Ending_5",
+        "category": ["endings"],
+        "region": "Day 25"
+    },
+    {
+        "name":"Ending_6",
+        "category": ["endings"],
+        "region": "Day 16"
+    },
+    {
+        "name":"Ending_7",
+        "category": ["endings"],
+        "region": "Day 23"
+    },
+    {
+        "name":"Ending_8",
+        "category": ["endings"],
+        "region": "Day 16"
+    },
+    {
+        "name":"Ending_9",
+        "category": ["endings"],
+        "region": "Day 23"
+    },
+    {
+        "name":"Ending_10",
+        "category": ["endings"],
+        "region": "Day 23"
+    },
+    {
+        "name":"Ending_11",
+        "category": ["endings"],
+        "region": "Day 30"
+    },
+    {
+        "name":"Ending_12",
+        "category": ["endings"],
+        "region": "Day 26"
+    },
+    {
+        "name":"Ending_13",
+        "category": ["endings"],
+        "region": "Day 31"
+    },
+    {
+        "name":"Ending_14",
+        "category": ["endings"],
+        "region": "Day 31"
+    },
+    {
+        "name":"Ending_15",
+        "category": ["endings"],
+        "region": "Day 31"
+    },
+    {
+        "name":"Ending_16",
+        "category": ["endings"],
+        "region": "Day 29"
+    },
+    {
+        "name":"Ending_17",
+        "category": ["endings"],
+        "region": "Day 4"
+    },
+    {
+        "name":"Ending_18",
+        "category": ["endings"],
+        "region": "Day 29"
+    },
+    {
+        "name":"Ending_19",
+        "category": ["endings"],
+        "region": "Day 31"
+    },
+    {
+        "name":"Ending_20",
+        "category": ["endings"],
+        "region": "Day 31"
+    },
+
+
+
+    {
+        "name": "Impor_Token",
+        "category": ["tokens"],
+        "region": "Day 4"
+    },
+    {
+        "name": "Obristan_Token",
+        "category": ["tokens"],
+        "region": "Day 4"
+    },
+    {
+        "name": "Antegria_Token",
+        "category": ["tokens"],
+        "region": "Day 5"
+    },
+    {
+        "name": "Arztotska_Token",
+        "category": ["tokens"],
+        "region": "Day 16"
+    },
+    {
+        "name": "Republia_Token",
+        "category": ["tokens"],
+        "region": "Day 23"
+    },
+    {
+        "name": "Kolechia_Token",
+        "category": ["tokens"],
+        "region": "Day 25"
+    },
+    {
+        "name": "United_Fed_Token",
+        "category": ["tokens"],
+        "region": "Day 30"
+    },
+
+
+    {
+        "name": "Time victory",
+        "category": ["goals"],
+        "requires": "|@Day31_event:ALL| and {YamlCompare(goal == 0)}",
+        "victory": true
+    },
+    {
+        "name": "Token Victory",
+        "category": ["goals", "tokens"],
+        "requires": "|@Token_event:ALL| and {YamlCompare(goal == 1)}",
+        "victory": true
+    },
+    {
+        "name": "Endings Victory",
+        "category": ["goals", "endings"],
+        "requires": "|@Ending_event:ALL| and {YamlCompare(goal == 2)}",
+        "victory": true
+    }
+]
+}
+

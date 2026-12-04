@@ -1,0 +1,6 @@
+{
+    "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.meta.schema.json",
+    "docs": {
+        "apworld_description": "Manual implementation of a Papers Please APworld. Glory to Arztotska!"
+    }
+}

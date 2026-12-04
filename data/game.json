@@ -1,0 +1,12 @@
+{
+    "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.game.schema.json",
+    "game": "PapersPlease",
+    "creator": "Tyrope",
+    "filler_item_name": "Glory to Arztotska!",
+    "starting_items": [
+        {
+            "items": ["Passports"]
+        }
+    ]
+}
+
