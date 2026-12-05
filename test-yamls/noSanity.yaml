@@ -1,0 +1,16 @@
+name: PapersPlease-NoSanity
+description: Test Yaml for no sanities.
+game: Manual_PapersPlease_Tyrope
+Manual_PapersPlease_Tyrope:
+  progression_balancing: normal
+  accessibility: full
+  tokensanity: false
+  endingsanity: false
+  local_items: []
+  non_local_items: []
+  start_inventory: {}
+  start_hints: []
+  start_location_hints: []
+  exclude_locations: []
+  priority_locations: []
+  start_inventory_from_pool: {}
