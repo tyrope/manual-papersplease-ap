@@ -119,10 +119,26 @@
         "copy_location": "Day_11"
     },
     {
+        "name":"e_day_12",
+        "category": ["days"],
+        "copy_location": "Day_12"
+    },
+    {
         "name":"e_day_14",
         "category": ["days"],
         "copy_location": "Day_14"
     },
+    {
+        "name":"e_day_17",
+        "category": ["days"],
+        "copy_location": "Day_17"
+    },
+    {
+        "name":"e_day_22",
+        "category": ["days"],
+        "copy_location": "Day_22"
+    },
+
 
     {
         "name":"e_token_1",

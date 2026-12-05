@@ -138,6 +138,29 @@
 
 
         {
+            "name": "Class 7 Apartment",
+            "category": ["housing"],
+            "useful": true,
+            "sort-key": "housing-01",
+            "requires": "e_day_12"
+        },
+        {
+            "name": "Class 6 Apartment",
+            "category": ["housing"],
+            "useful": true,
+            "sort-key": "housing-02",
+            "requires": "e_day_17"
+        },
+        {
+            "name": "Class 5 Apartment",
+            "category": ["housing"],
+            "useful": true,
+            "sort-key": "housing-03",
+            "requires": "e_day_22"
+        },
+
+
+        {
             "name": "Poison",
             "category": ["Story items"],
             "progression": true,
