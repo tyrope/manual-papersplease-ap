@@ -2,6 +2,158 @@
     "$schema": "https://github.com/ManualForArchipelago/Manual/raw/main/schemas/Manual.locations.schema.json",
     "data": [
         {
+            "name":"Day_1",
+            "category":["days"],
+            "region":"Day 1"
+        },
+        {
+            "name":"Day_2",
+            "category":["days"],
+            "region":"Day 1"
+        },
+        {
+            "name":"Day_3",
+            "category":["days"],
+            "region":"Day 3"
+        },
+        {
+            "name":"Day_4",
+            "category":["days"],
+            "region":"Day 4"
+        },
+        {
+            "name":"Day_5",
+            "category":["days"],
+            "region":"Day 5"
+        },
+        {
+            "name":"Day_6",
+            "category":["days"],
+            "region":"Day 6"
+        },
+        {
+            "name":"Day_7",
+            "category":["days"],
+            "region":"Day 7"
+        },
+        {
+            "name":"Day_8",
+            "category":["days"],
+            "region":"Day 8"
+        },
+        {
+            "name":"Day_9",
+            "category":["days"],
+            "region":"Day 11"
+        },
+        {
+            "name":"Day_10",
+            "category":["days"],
+            "region":"Day 11"
+        },
+        {
+            "name":"Day_11",
+            "category":["days"],
+            "region":"Day 11"
+        },
+        {
+            "name":"Day_12",
+            "category":["days"],
+            "region":"Day 12"
+        },
+        {
+            "name":"Day_13",
+            "category":["days"],
+            "region":"Day 13"
+        },
+        {
+            "name":"Day_14",
+            "category":["days"],
+            "region":"Day 14"
+        },
+        {
+            "name":"Day_15",
+            "category":["days"],
+            "region":"Day 15"
+        },
+        {
+            "name":"Day_16",
+            "category":["days"],
+            "region":"Day 16"
+        },
+        {
+            "name":"Day_17",
+            "category":["days"],
+            "region":"Day 18"
+        },
+        {
+            "name":"Day_18",
+            "category":["days"],
+            "region":"Day 18"
+        },
+        {
+            "name":"Day_19",
+            "category":["days"],
+            "region":"Day 20"
+        },
+        {
+            "name":"Day_20",
+            "category":["days"],
+            "region":"Day 20"
+        },
+        {
+            "name":"Day_21",
+            "category":["days"],
+            "region":"Day 20"
+        },
+        {
+            "name":"Day_22",
+            "category":["days"],
+            "region":"Day 20"
+        },
+        {
+            "name":"Day_23",
+            "category":["days"],
+            "region":"Day 23"
+        },
+        {
+            "name":"Day_24",
+            "category":["days"],
+            "region":"Day 24"
+        },
+        {
+            "name":"Day_25",
+            "category":["days"],
+            "region":"Day 25"
+        },
+        {
+            "name":"Day_26",
+            "category":["days"],
+            "region":"Day 26"
+        },
+        {
+            "name":"Day_27",
+            "category":["days"],
+            "region":"Day 27"
+        },
+        {
+            "name":"Day_28",
+            "category":["days"],
+            "region":"Day 27"
+        },
+        {
+            "name":"Day_29",
+            "category":["days"],
+            "region":"Day 29"
+        },
+        {
+            "name":"Day_30",
+            "category":["days"],
+            "region":"Day 30"
+        },
+
+
+        {
             "name":"Ending_1",
             "category": ["endings"],
             "region": "Day 1"
@@ -101,6 +253,8 @@
             "category": ["endings"],
             "region": "Day 31"
         },
+
+
         {
             "name": "Impor_Token",
             "category": ["tokens"],
