@@ -140,7 +140,7 @@
 
         {
             "name": "Victory!",
-            "requires": "(({YamlCompare(tokensanity)} and |@Token_event:7|) or {YamlCompare(!tokensanity)}) and (({YamlCompare(endingsanity)} and |@Ending_event:20|) or {YamlCompare(!endingsanity)}) and |@Day31_event:1|",
+            "requires": "(({YamlCompare(tokensanity = true)} and |@Token_event:7|) or {YamlCompare(tokensanity = false)}) and (({YamlCompare(endingsanity = true)} and |@Ending_event:20|) or {YamlCompare(endingsanity = false)}) and |@Day31_event:1|",
             "victory": true
         }
     ]
