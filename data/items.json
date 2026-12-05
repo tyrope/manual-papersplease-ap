@@ -222,6 +222,21 @@
         },
 
 
+        {
+            "name": "Cobrastan Passport",
+            "filler": true,
+            "count": 1
+        },
+        {
+            "name": "Contraband",
+            "filler": true,
+            "count": 10
+        },
+        {
+            "name": "M.O.A. Citation",
+            "filler": true,
+            "count": 10
+        }
     ]
 }
 
