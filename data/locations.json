@@ -144,19 +144,19 @@
     {
         "name": "Time victory",
         "category": ["goals"],
-        "requires": "|@Day31_event:ALL| and {YamlCompare(goal == 0)}",
+        "requires": "|@Day31_event:6| and {YamlCompare(goal == 0)}",
         "victory": true
     },
     {
         "name": "Token Victory",
         "category": ["goals", "tokens"],
-        "requires": "|@Token_event:ALL| and {YamlCompare(goal == 1)}",
+        "requires": "|@Token_event:7| and {YamlCompare(goal == 1)}",
         "victory": true
     },
     {
         "name": "Endings Victory",
         "category": ["goals", "endings"],
-        "requires": "|@Ending_event:ALL| and {YamlCompare(goal == 2)}",
+        "requires": "|@Ending_event:20| and {YamlCompare(goal == 2)}",
         "victory": true
     }
 ]
