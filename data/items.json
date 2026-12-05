@@ -44,16 +44,28 @@
             "sort-key": "document-07"
         },
         {
-            "name": "Passport seizure slips",
+            "name": "Grants of Asylum",
             "category": ["Document"],
             "progression": true,
             "sort-key": "document-08"
         },
         {
-            "name": "Access permits",
+            "name": "Passport seizure slips",
             "category": ["Document"],
             "progression": true,
             "sort-key": "document-09"
+        },
+        {
+            "name": "Vaccination certificates",
+            "category": ["Document"],
+            "progression": true,
+            "sort-key": "document-10"
+        },
+        {
+            "name": "Access permits",
+            "category": ["Document"],
+            "progression": true,
+            "sort-key": "document-11"
         },
 
 
@@ -70,22 +82,28 @@
             "sort-key": "booth-02"
         },
         {
-            "name": "Tranq rifle",
+            "name": "Wanted criminals list",
             "category": ["Booth unlocks"],
             "progression": true,
             "sort-key": "booth-03"
         },
         {
-            "name": "Reason stamp",
+            "name": "Tranq rifle",
             "category": ["Booth unlocks"],
             "progression": true,
             "sort-key": "booth-04"
         },
         {
-            "name": "Sniper rifle",
+            "name": "Reason stamp",
             "category": ["Booth unlocks"],
             "progression": true,
             "sort-key": "booth-05"
+        },
+        {
+            "name": "Sniper rifle",
+            "category": ["Booth unlocks"],
+            "progression": true,
+            "sort-key": "booth-06"
         },
 
 

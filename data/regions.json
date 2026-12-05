@@ -40,7 +40,8 @@
         "requires": "|ID supplements|"
     },
     "Day 14":{
-        "connects_to": ["Day 15"]
+        "connects_to": ["Day 15"],
+        "requires": "|Wanted criminals list|"
     },
     "Day 15":{
         "connects_to": ["Day 16"]
@@ -54,8 +55,12 @@
         "requires": "|Reason stamp|"
     },
     "Day 20":{
-        "connects_to": ["Day 23"],
+        "connects_to": ["Day 21"],
         "requires": "|Poison|"
+    },
+    "Day 21":{
+        "connects_to": ["Day 23"],
+        "requires": "|Grants of Asylum|"
     },
     "Day 23":{
         "connects_to": ["Day 24"],
@@ -69,7 +74,8 @@
         "connects_to": ["Day 26"]
     },
     "Day 26":{
-        "connects_to": ["Day 27"]
+        "connects_to": ["Day 27"],
+        "requires": "|Vaccination certificates|"
     },
     "Day 27":{
         "connects_to": ["Day 29"],
