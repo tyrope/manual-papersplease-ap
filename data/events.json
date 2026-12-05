@@ -103,6 +103,26 @@
     },
 
 
+    {
+        "name":"e_day_5",
+        "category": ["days"],
+        "copy_location": "Day_5"
+    },
+    {
+        "name":"e_day_8",
+        "category": ["days"],
+        "copy_location": "Day_8"
+    },
+    {
+        "name":"e_day_11",
+        "category": ["days"],
+        "copy_location": "Day_11"
+    },
+    {
+        "name":"e_day_14",
+        "category": ["days"],
+        "copy_location": "Day_14"
+    },
 
     {
         "name":"e_token_1",

@@ -111,25 +111,29 @@
             "name": "Inspect mode",
             "category": ["Booth upgrades"],
             "useful": true,
-            "sort-key": "upgrade-01"
+            "sort-key": "upgrade-01",
+            "requires": "e_day_5"
         },
         {
             "name": "Stamp toggle",
             "category": ["Booth upgrades"],
             "useful": true,
-            "sort-key": "upgrade-02"
+            "sort-key": "upgrade-02",
+            "requires": "e_day_8"
         },
         {
             "name": "Rulebook shortcuts",
             "category": ["Booth upgrades"],
             "useful": true,
-            "sort-key": "upgrade-03"
+            "sort-key": "upgrade-03",
+            "requires": "e_day_11"
         },
         {
             "name": "Quick inspect",
             "category": ["Booth upgrades"],
             "useful": true,
-            "sort-key": "upgrade-04"
+            "sort-key": "upgrade-04",
+            "requires": "e_day_14"
         },
 
 
