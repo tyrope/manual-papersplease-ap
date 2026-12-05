@@ -15,7 +15,7 @@
     },
     "Day 5":{
         "connects_to": ["Day 6"],
-        "requires": "|Detain button|"
+        "requires": "|Detain button| and |Dari Ludum note|"
     },
     "Day 6":{
         "connects_to": ["Day 7"],
@@ -30,10 +30,12 @@
         "requires": "|Diplomatic authorizations|"
     },
     "Day 11":{
-        "connects_to": ["Day 12"]
+        "connects_to": ["Day 12"],
+        "requires": "|EZIC cipher| and |EZIC cipher decoder|"
     },
     "Day 12":{
-        "connects_to": ["Day 13"]
+        "connects_to": ["Day 13"],
+        "requires": "|Arstotzka Arskickers pennant|"
     },
     "Day 13":{
         "connects_to": ["Day 14"],
@@ -44,11 +46,16 @@
         "requires": "|Wanted criminals list|"
     },
     "Day 15":{
-        "connects_to": ["Day 16"]
+        "connects_to": ["Day 16"],
+        "requires": "|Bomb|"
     },
     "Day 16":{
-        "connects_to": ["Day 18"],
+        "connects_to": ["Day 17"],
         "requires": "|Tranq rifle|"
+    },
+    "Day 17":{
+        "connects_to": ["Day 18"],
+        "requires": "|EZIC passport cipher|"
     },
     "Day 18":{
         "connects_to": ["Day 20"],
@@ -60,7 +67,7 @@
     },
     "Day 21":{
         "connects_to": ["Day 23"],
-        "requires": "|Grants of Asylum|"
+        "requires": "|Grants of Asylum| and |Watch|"
     },
     "Day 23":{
         "connects_to": ["Day 24"],
@@ -71,7 +78,8 @@
         "requires": "|Passport seizure slips|"
     },
     "Day 25":{
-        "connects_to": ["Day 26"]
+        "connects_to": ["Day 26"],
+        "requires": "|Locket|"
     },
     "Day 26":{
         "connects_to": ["Day 27"],
@@ -82,7 +90,8 @@
         "requires": "|Access permits|"
     },
     "Day 29":{
-        "connects_to": ["Day 30"]
+        "connects_to": ["Day 30"],
+        "requires": "|Photo of Julia|"
     },
     "Day 30":{
         "connects_to": ["Day 31"]

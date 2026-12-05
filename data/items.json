@@ -161,10 +161,64 @@
 
 
         {
+            "name": "Dari Ludum note",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-06"
+        },
+        {
+            "name": "EZIC cipher",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-08"
+        },
+        {
+            "name": "EZIC cipher decoder",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-10"
+        },
+        {
+            "name": "Arstotzka Arskickers pennant",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-13"
+        },
+        {
+            "name": "Bomb",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-15"
+        },
+        {
+            "name": "EZIC passport cipher",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-17"
+        },
+        {
             "name": "Poison",
             "category": ["Story items"],
             "progression": true,
+            "sort-key": "story-20"
+        },
+        {
+            "name": "Watch",
+            "category": ["Story items"],
+            "progression": true,
             "sort-key": "story-21"
+        },
+        {
+            "name": "Locket",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-25"
+        },
+        {
+            "name": "Photo of Julia",
+            "category": ["Story items"],
+            "progression": true,
+            "sort-key": "story-29"
         },
 
 
