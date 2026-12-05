@@ -1,20 +1,19 @@
 {
     "$schema": "https://raw.githubusercontent.com/ManualForArchipelago/Manual/main/schemas/Manual.options.schema.json",
     "user":{
-        "goal": {
-            "type": "Choice",
-            "display_name": "Goal",
+        "tokensanity": {
+            "type": "Toggle",
+            "display_name": "Token Sanity",
             "description": [
-                "How to complete this slot:",
-                "Days: Unlocking endless mode on day 31.",
-                "Tokens: Receive all 7 tokens.",
-                "Endings: Complete all 20 endings."
-            ],
-            "values": {
-                "days": 0,
-                "tokens": 1,
-                "endings": 2
-            }
+                "Are all 7 tokens required to goal?"
+            ]
+        },
+        "endingsanity": {
+            "type": "Toggle",
+            "display_name": "Ending Sanity",
+            "description": [
+                "Are all 20 endings required to goal?"
+            ]
         }
     }
 }
